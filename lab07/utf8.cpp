@@ -105,12 +105,13 @@ void tytulowe(char tekst[]){
 
         }
         else if (i+1<n){
-            if(i==0 || tekst[i-2]==' '){
+            if(i==0 || tekst[i-1]==' '){
                 polskiNaDuze(tekst[i],tekst[i+1]);
          }
             else{
                 polskiNaMaly(tekst[i],tekst[i+1]);
             }
+            i++;
         }
     }
     cout<<tekst;

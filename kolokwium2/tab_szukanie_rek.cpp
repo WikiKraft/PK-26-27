@@ -38,6 +38,13 @@ int maksimum_rek(int* tab, int n){
     }
     return maks;
 }
+
+int szukaj2(int* tab, int lewy, int prawy, int szukana){
+    
+    
+}
+
+
 int main(){
     int n;
     cout<<"N:";

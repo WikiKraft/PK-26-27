@@ -3,6 +3,13 @@
 
 using namespace std;
 
+enum class Warunek {
+    PARZYSTA,
+    NIEPARZYSTA,
+    DODATNIA,
+    UJEMNA
+};
+
 void losowe_wypisz(int* tab,int n, int zakres){
     int i=0;
 
@@ -32,8 +39,47 @@ float srednia(int* tab,int n){
     return srednia;
 }
 
-int parzyste(int* tab,int n){
+void parzyste(int* tab,int n){
+    int liczba=0;
     
+    for(int i=0; i<n;i++){
+        if(*(tab+i)%2==0){
+            liczba++;
+        }
+    }
+    int* paz=new int[liczba];
+
+    int licznik=0;
+    
+    for(int i=0;i<n;i++){
+
+            if(*(tab+i)%2==0){
+
+             *(paz+licznik)=*(tab+i);
+             licznik++;
+            }
+        
+        
+    }
+
+    cout<<"Liczba pazystych: "<<liczba<<endl;
+    cout<<"Pazyste: ";
+    for(int i=0;i<liczba;i++){
+        cout<<setw(3)<<*(paz+i)<<" ";
+    }
+
+}
+
+int l_sredniej(int* tab, int n,float sre){
+
+    int ilosc=0;
+    for(int i=0;i<n;i++){
+        
+        if(*(tab+i)>sre){
+            ilosc++;
+        }
+    }
+    return ilosc;
 }
 
 int main(){
@@ -56,4 +102,9 @@ int main(){
 
     float sre=srednia(tab,n);
     cout<<"Srednia: "<<sre<<endl;
+
+    parzyste(tab,n);
+    int liczba=l_sredniej(tab,n,sre);
+
+    cout<<endl<<"Wieksze od sredniej:"<<liczba;
 }

@@ -89,6 +89,7 @@ void zamiana(int** tab,int h,int m){
     }
 }
 
+
 int main(){
     int n,m;
     cout<<"N: ";

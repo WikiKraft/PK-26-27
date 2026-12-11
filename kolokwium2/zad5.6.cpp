@@ -34,3 +34,4 @@ int main(){
     long wyn=potega(pod,wyk);
     cout<<"Wynik: "<<wyn;
 }
+

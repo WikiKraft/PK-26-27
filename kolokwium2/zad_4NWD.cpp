@@ -12,6 +12,15 @@ int nwd(int a, int b){
     }
     return nwd;
 }
+
+int nwd_rek(int a,int b){
+    int nwd;
+    if(b==0){
+        return a;
+    }
+    return nwd=nwd_rek(b,a%b);
+}
+
 int main(){
     int a,b;
     cout<<"A: ";
@@ -20,5 +29,6 @@ int main(){
     cin>>b;
     int n=nwd(a,b);
     cout<<"NWD: "<<n;
-
+    int n2=nwd_rek(a,b);
+    cout<<"NWD:"<<n2;
 }
