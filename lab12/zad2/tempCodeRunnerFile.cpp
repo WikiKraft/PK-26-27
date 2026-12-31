@@ -1,0 +1,2 @@
+
+    Osoba os;
